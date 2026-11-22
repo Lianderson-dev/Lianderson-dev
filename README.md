@@ -5,7 +5,7 @@ Estou construindo minha base em **Java**, **MySQL** e APIs REST, e buscando minh
 
 ## 🛠️ Tecnologias
 
-![Tecnologias](https://skillicons.dev/icons?i=java,mysql,git,github)
+![Tecnologias](https://skillicons.dev/icons?i=java,mysql,git,github&theme=dark&perline=4)
 
 ## 🌱 Estudando agora
 
