@@ -14,7 +14,6 @@ Estou construindo minha base em **Java**, **MySQL** e APIs REST, e buscando minh
 
 - Java e Programação Orientada a Objetos
 - MySQL e modelagem de banco de dados
-- Construção de APIs REST
 
 ## 📊 Estatísticas
 
