@@ -1,7 +1,7 @@
 # Olá, eu sou Lianderson Everton 👋
 
 Estudante de Análise e Desenvolvimento de Sistemas, focando em **desenvolvimento back end**.
-Estou construindo minha base em **Java**, **MySQL** e APIs REST, e buscando minha primeira oportunidade de estágio.
+Estou construindo minha base em **Java**, **MySQL** e buscando minha primeira oportunidade de estágio.
 
 ## 🛠️ Tecnologias
 
